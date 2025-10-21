@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="MotoXtreme: motocicletas de alta cilindrada premium. Diseño, rendimiento y exclusividad.">
+  <title>MotoXtreme | Alta Cilindrada Premium</title>
+  
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  
+  <!-- AOS Animations -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+  
+  <!-- Estilos -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<!-- Lightbox -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css">
+<!-- Botón de WhatsApp -->
+<a href="https://wa.me/521234567890?text=Hola,%20quiero%20información%20sobre%20MotoXtreme" 
+   class="whatsapp-btn" target="_blank" aria-label="Contactar por WhatsApp">
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+<!-- Toggle Modo Oscuro/Claro -->
+<button class="theme-toggle" id="themeToggle" aria-label="Cambiar tema">
+  <i class="fas fa-moon"></i>
+</button>
+<body>
+
+  <!-- Barra de navegación -->
+  <header class="navbar" data-aos="fade-down">
+    <div class="container">
+      <div class="logo">
+        <h2>Moto<span>Xtreme</span></h2>
+      </div>
+      <nav class="nav-menu">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#acerca">Sobre Nosotros</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#" class="btn-contact">Contacto</a>
+      </nav>
+      <div class="nav-toggle" id="navToggle">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Slider con parallax -->
+  <section class="hero-slider">
+    <div class="parallax-bg"></div>
+    <div class="slide active" data-aos="fade">
+      <div class="slide-content">
+        <h1>Alta Cilindrada<br>con Propósito</h1>
+        <p>Diseño atemporal, rendimiento refinado, experiencia pura.</p>
+        <a href="#catalogo" class="btn">Explorar Modelos</a>
+      </div>
+    </div>
+    <!-- Puntos del slider -->
+    <div class="slider-nav">
+      <span class="dot active" data-slide="0"></span>
+      <span class="dot" data-slide="1"></span>
+      <span class="dot" data-slide="2"></span>
+    </div>
+  </section>
+
+  <!-- Banner Publicitario MEJORADO -->
+  <section class="banner-ad" data-aos="fade-up">
+    <div class="container">
+      <i class="fas fa-motorcycle"></i>
+      <p>Acceso exclusivo: Agenda una prueba de manejo privada en tu ciudad.</p>
+      <a href="#" class="btn-banner" id="openContactModal">Agendar Ahora</a>
+    </div>
+  </section>
+
+<!-- Catálogo con Lightbox -->
+<section id="catalogo" class="catalogo">
+  <div class="container" data-aos="fade-up">
+    <h2>Nuestros Modelos</h2>
+    <div class="moto-grid">
+      <div class="moto-card" data-aos="zoom-in" data-aos-delay="100">
+        <a href="images/xtr900.jpg" data-lightbox="motos" data-title="XTR-900 · 1200cc">
+          <div class="moto-img-placeholder">XTR-900</div>
+        </a>
+        <h3>XTR-900</h3>
+        <p>1200cc · Tracción trasera · ABS Pro</p>
+      </div>
+      <div class="moto-card" data-aos="zoom-in" data-aos-delay="200">
+        <a href="images/nightrider.jpg" data-lightbox="motos" data-title="NightRider 1300 · 1300cc">
+          <div class="moto-img-placeholder">NightRider</div>
+        </a>
+        <h3>NightRider 1300</h3>
+        <p>1300cc · Suspensión electrónica</p>
+      </div>
+      <!-- Repite para los demás... -->
+      <div class="moto-card" data-aos="zoom-in" data-aos-delay="300">
+        <a href="images/phantom.jpg" data-lightbox="motos" data-title="Phantom GT · 1100cc">
+          <div class="moto-img-placeholder">Phantom GT</div>
+        </a>
+        <h3>Phantom GT</h3>
+        <p>1100cc · Chasis de aluminio</p>
+      </div>
+      <div class="moto-card" data-aos="zoom-in" data-aos-delay="400">
+        <a href="images/viper.jpg" data-lightbox="motos" data-title="Viper RS · 1400cc">
+          <div class="moto-img-placeholder">Viper RS</div>
+        </a>
+        <h3>Viper RS</h3>
+        <p>1400cc · Full carbono</p>
+      </div>
+      <div class="moto-card" data-aos="zoom-in" data-aos-delay="500">
+        <a href="images/thunderbolt.jpg" data-lightbox="motos" data-title="Thunderbolt S · 1250cc">
+          <div class="moto-img-placeholder">Thunderbolt</div>
+        </a>
+        <h3>Thunderbolt S</h3>
+        <p>1250cc · Tracción integral</p>
+      </div>
+      <div class="moto-card" data-aos="zoom-in" data-aos-delay="600">
+        <a href="images/apex.jpg" data-lightbox="motos" data-title="Apex R · 1000cc">
+          <div class="moto-img-placeholder">Apex R</div>
+        </a>
+        <h3>Apex R</h3>
+        <p>1000cc · 200 HP</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Acerca de -->
+  <section id="acerca" class="acerca-de">
+    <div class="container" data-aos="fade-up">
+      <h2>Sobre MotoXtreme</h2>
+      <div class="acordeones">
+        <div class="acordeon-item">
+          <button class="acordeon-header">Quiénes Somos</button>
+          <div class="acordeon-content">
+            <p>Fundada en 2010, MotoXtreme nace de la pasión por la ingeniería de precisión y el diseño funcional. Operamos en 12 países y somos referentes en motocicletas de alta gama en Latinoamérica.</p>
+          </div>
+        </div>
+        <div class="acordeon-item">
+          <button class="acordeon-header">Misión</button>
+          <div class="acordeon-content">
+            <p>Ofrecer experiencias de conducción excepcionales mediante motocicletas que combinan innovación, artesanía y rendimiento sostenible.</p>
+          </div>
+        </div>
+        <div class="acordeon-item">
+          <button class="acordeon-header">Visión</button>
+          <div class="acordeon-content">
+            <p>Ser reconocidos globalmente como creadores de las motocicletas más deseadas por los puristas de la conducción.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Equipo -->
+  <section id="equipo" class="equipo">
+    <div class="container" data-aos="fade-up">
+      <h2>Nuestro Equipo</h2>
+      <div class="equipo-grid">
+        <div class="miembro" data-aos="fade-up" data-aos-delay="100">
+          <div class="miembro-img"><i class="fas fa-user-tie"></i></div>
+          <h4>Carlos Méndez</h4>
+          <p>CEO & Fundador</p>
+        </div>
+        <div class="miembro" data-aos="fade-up" data-aos-delay="200">
+          <div class="miembro-img"><i class="fas fa-paint-brush"></i></div>
+          <h4>Lucía Rojas</h4>
+          <p>Directora de Diseño</p>
+        </div>
+        <div class="miembro" data-aos="fade-up" data-aos-delay="300">
+          <div class="miembro-img"><i class="fas fa-cogs"></i></div>
+          <h4>Javier Torres</h4>
+          <p>Ingeniero Jefe</p>
+        </div>
+        <div class="miembro" data-aos="fade-up" data-aos-delay="400">
+          <div class="miembro-img"><i class="fas fa-bullhorn"></i></div>
+          <h4>Ana Silva</h4>
+          <p>Marketing Estratégico</p>
+        </div>
+        <div class="miembro" data-aos="fade-up" data-aos-delay="500">
+          <div class="miembro-img"><i class="fas fa-headset"></i></div>
+          <h4>Ricardo Fuentes</h4>
+          <p>Postventa & Soporte</p>
+        </div>
+        <div class="miembro" data-aos="fade-up" data-aos-delay="600">
+          <div class="miembro-img"><i class="fas fa-smile"></i></div>
+          <h4>María Gómez</h4>
+          <p>Experiencia del Cliente</p>
+        </div>
+        <div class="miembro" data-aos="fade-up" data-aos-delay="700">
+          <div class="miembro-img"><i class="fas fa-industry"></i></div>
+          <h4>Diego Alvarado</h4>
+          <p>Desarrollo de Producto</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chatbot -->
+  <div class="chatbot-container" id="chatbot">
+    <div class="chat-header">
+      <h3>Asistente MotoXtreme</h3>
+      <span class="close-btn" id="closeChat">&times;</span>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <p>¿En qué puedo ayudarte hoy?</p>
+    </div>
+    <div class="chat-input">
+      <input type="text" id="userInput" placeholder="Escribe tu consulta..." />
+      <button id="sendBtn"><i class="fas fa-paper-plane"></i></button>
+    </div>
+  </div>
+  <button class="chat-toggle" id="openChat">
+    <i class="fas fa-comments"></i>
+  </button>
+
+  <!-- Modal de Contacto -->
+  <div class="modal-overlay" id="contactModal">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Agenda tu Prueba de Manejo</h3>
+        <span class="close-modal" id="closeContactModal">&times;</span>
+      </div>
+      <div class="modal-body">
+        <form id="contactForm">
+          <div class="form-group">
+            <input type="text" id="nombre" placeholder="Nombre completo" required>
+          </div>
+          <div class="form-group">
+            <input type="email" id="email" placeholder="Correo electrónico" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" id="telefono" placeholder="Teléfono (opcional)">
+          </div>
+          <div class="form-group">
+            <select id="moto" required>
+              <option value="" disabled selected>Selecciona un modelo</option>
+              <option value="xtr900">XTR-900</option>
+              <option value="nightrider">NightRider 1300</option>
+              <option value="phantom">Phantom GT</option>
+              <option value="viper">Viper RS</option>
+              <option value="thunderbolt">Thunderbolt S</option>
+              <option value="apex">Apex R</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea id="mensaje" placeholder="Comentarios adicionales (opcional)"></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Enviar Solicitud</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer data-aos="fade-up">
+    <div class="container">
+      <p>&copy; 2025 MotoXtreme. Todos los derechos reservados.</p>
+      <div class="footer-links">
+        <a href="#">Términos</a>
+        <a href="#">Privacidad</a>
+        <a href="#">Soporte</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- EmailJS (CDN) -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  
+  <!-- AOS -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  
+  <!-- JS personalizado -->
+  
+  <!-- Lightbox JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+
+
+
+  <script src="js.js"></script>
+</body>
+</html>
